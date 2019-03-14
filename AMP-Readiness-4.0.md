@@ -1,3 +1,5 @@
 # AMP Readiness 4.0
 
-We're happy to announce a major update to AMP Readiness. We've retooled almost every part of the extension, to help you more.
+Refreshingly new, with all the features you like and more.
+
+![New icon](https://github.com/ampproject/amp-readiness/raw/master/docs/icons.png)
